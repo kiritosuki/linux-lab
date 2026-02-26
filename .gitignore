@@ -1,0 +1,156 @@
+########################################
+# OS / Platform
+########################################
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.nfs*
+.fuse_hidden*
+.directory
+
+
+########################################
+# Editor / IDE
+########################################
+
+# VS Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# JetBrains (IntelliJ IDEA, GoLand, CLion, etc.)
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Vim
+*.swp
+*.swo
+*.swn
+*.swx
+*.vim
+.vim/
+
+# Emacs
+*~
+\#*\#
+.\#*
+
+
+########################################
+# Go
+########################################
+
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binaries
+*.test
+
+# Go build cache
+/go.work
+/go.work.sum
+
+# Local Go build output (if you use these)
+bin/
+dist/
+out/
+
+
+########################################
+# Java
+########################################
+
+# Compiled class files
+*.class
+
+# Package files
+*.jar
+*.war
+*.ear
+
+# Maven / Gradle
+target/
+build/
+.gradle/
+
+# Logs
+hs_err_pid*
+
+
+########################################
+# C / C++
+########################################
+
+# Object files
+*.o
+*.obj
+
+# Static / dynamic libs
+*.a
+*.lib
+*.so
+*.dylib
+
+# Executables
+*.out
+*.exe
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake-build-*/
+
+
+########################################
+# Logs / Runtime
+########################################
+
+*.log
+*.pid
+*.lock
+
+
+########################################
+# Temporary / Scratch
+########################################
+
+tmp/
+temp/
+*.tmp
+*.bak
+
+
+########################################
+# Experiments / Debug
+########################################
+
+# Core dumps
+core
+core.*
+
+# strace / perf outputs
+*.strace
+perf.data
+perf.data.old
